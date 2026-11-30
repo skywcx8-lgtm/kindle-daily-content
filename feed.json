@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T22:10:11+08:00",
+  "updatedAt": "2026-11-30T22:11:30+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-02",
+      "card": {
+        "person": "萨默·桑德斯",
+        "idea": "高压时先找回初心、自主选择与支持者",
+        "story": "1992年巴塞罗那奥运会最后一场个人赛前，萨默·桑德斯怒气热身。她随即独处，依次回答为何而游、为谁而游、谁会无条件支持自己，卸下压力，最终从第五名追到第一名。",
+        "lesson": "本项目原创：难题前默答三问：为何做、为谁做、谁支持我",
+        "sourceTitle": "The Three Questions Summer Sanders Asked Herself Before Winning Gold",
+        "sourceUrl": "https://sier.stanford.edu/news/three-questions-summer-sanders-asked-herself-winning-gold",
+        "sourceDate": "2026-04-14",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：压力来了别硬扛，三问定心，狠狠干好眼前这一程！",
+      "reviewedAt": "2026-11-30T22:10:58+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-01",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：别急着套模板，抓住真动作，狠狠干出鲜活人物！",
       "reviewedAt": "2026-11-28T22:09:56+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-11-29",
-      "card": {
-        "person": "Astro Teller",
-        "idea": "先并排试几条粗路线，再把优势合成强方案",
-        "story": "面对限期六个月的任务，X负责人Astro Teller不主张一开始押注单一路线。他会先并行做五个粗糙原型，再比较优缺点，最后把最佳方案或几项优势组合成正式版本。",
-        "lesson": "本项目原创：难题先并排试三份草案，再合并强项",
-        "sourceTitle": "Why you need to fail at work with Astro Teller (Transcript)",
-        "sourceUrl": "https://www.ted.com/podcasts/why-you-need-to-fail-at-work-with-astro-teller-transcript",
-        "sourceDate": "2026-10-27",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：别押宝第一招，三路开干，把最强解拼出来！",
-      "reviewedAt": "2026-11-27T22:10:30+08:00",
       "revision": 1
     }
   ]
