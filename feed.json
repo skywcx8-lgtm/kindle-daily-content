@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:16:30+08:00",
+  "updatedAt": "2026-12-03T22:12:09+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-05",
+      "card": {
+        "person": "谷爱凌",
+        "idea": "自信不是喊出来的，是每天留下行动证据",
+        "story": "米兰冬奥会上，谷爱凌夺得一金两银。面对压力和自我怀疑，她不靠口号撑住，而是回看十年来每次到场训练、全力投入的事实；这些日复一日的行动，成了她相信自己的依据。",
+        "lesson": "本项目原创：每天收工记一条按计划完成的证据",
+        "sourceTitle": "Sport takes her places: The inspiring journeys of female athletes at Milano Cortina 2026",
+        "sourceUrl": "https://www.olympics.com/ioc/news/sport-takes-her-places-the-inspiring-journeys-of-female-athletes-at-milano-cortina-2026",
+        "sourceDate": "2026-03-06",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：别等自信从天而降，今天干成一件，底气就多一格！",
+      "reviewedAt": "2026-12-03T22:11:43+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-04",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：任务再多也别乱撞，锁定这一段，狠狠干完再换挡！",
       "reviewedAt": "2026-12-01T22:15:39+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-02",
-      "card": {
-        "person": "萨默·桑德斯",
-        "idea": "高压时先找回初心、自主选择与支持者",
-        "story": "1992年巴塞罗那奥运会最后一场个人赛前，萨默·桑德斯怒气热身。她随即独处，依次回答为何而游、为谁而游、谁会无条件支持自己，卸下压力，最终从第五名追到第一名。",
-        "lesson": "本项目原创：难题前默答三问：为何做、为谁做、谁支持我",
-        "sourceTitle": "The Three Questions Summer Sanders Asked Herself Before Winning Gold",
-        "sourceUrl": "https://sier.stanford.edu/news/three-questions-summer-sanders-asked-herself-winning-gold",
-        "sourceDate": "2026-04-14",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：压力来了别硬扛，三问定心，狠狠干好眼前这一程！",
-      "reviewedAt": "2026-11-30T22:10:58+08:00",
       "revision": 1
     }
   ]
