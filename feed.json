@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T22:17:39+08:00",
+  "updatedAt": "2026-12-05T22:11:07+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-07",
+      "card": {
+        "person": "安雅·米歇尔",
+        "idea": "各部分单独过关，不等于整套系统能跑通",
+        "story": "加州理工学生安雅参与制造两台攀爬机器人。各分系统单独运行良好，合在一起却频频出错。团队不断修正整合问题，最终机器人稳定登顶，赢得比赛。",
+        "lesson": "本项目原创：综合题分三步做，再串联验算",
+        "sourceTitle": "Climbing to the Top: Inside Caltech's 41st Annual ME 72 Student Engineering Competition",
+        "sourceUrl": "https://www.caltech.edu/about/news/climbing-to-the-top-inside-caltechs-41st-annual-me-72-student-engineering-competition",
+        "sourceDate": "2026-03-16",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：别怕零件互相打架；你每解决一个接口，整套本领就更能打！",
+      "reviewedAt": "2026-12-05T22:10:29+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-06",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：别等自信从天而降，今天干成一件，底气就多一格！",
       "reviewedAt": "2026-12-03T22:11:43+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-04",
-      "card": {
-        "person": "卡尔·戴塞罗斯",
-        "idea": "一条真问题能穿过学科，越追越深",
-        "story": "卡尔·戴塞罗斯大学写诗时，着迷于文字为何能让人产生情绪。他没有丢下这个问题：转向生物化学，研究细胞如何形成感觉，又进入精神医学，最终发展出光遗传学。",
-        "lesson": "本项目原创：遇到大问题，换两门学科各解释一次",
-        "sourceTitle": "How can a book make you cry?",
-        "sourceUrl": "https://news.harvard.edu/gazette/story/2026/10/how-can-a-book-make-you-cry/",
-        "sourceDate": "2026-10-14",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：别被学科边界拦住，追紧真问题，狠狠干到更深处！",
-      "reviewedAt": "2026-12-02T22:15:56+08:00",
       "revision": 1
     }
   ]
