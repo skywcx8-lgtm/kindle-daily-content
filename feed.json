@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T22:13:18+08:00",
+  "updatedAt": "2026-12-07T22:07:57+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-09",
+      "card": {
+        "person": "劳伦·埃德加",
+        "idea": "资源有限时，先排必做项，再准备取舍",
+        "story": "宇航员候选人劳伦·埃德加曾参与阿尔忒弥斯三号地质团队。她介绍，月球考察要先定地点和关键观察，用优先矩阵安排样本，并预先写清哪些任务可删、哪些有余时再做。",
+        "lesson": "本项目原创：开题前列必做、可删、拓展三栏",
+        "sourceTitle": "From Earth to Orbit: A Q&A with Astronaut Candidate Lauren Edgar (PhD '13)",
+        "sourceUrl": "https://www.caltech.edu/about/news/from-earth-to-orbit-a-qa-with-astronaut-candidate-lauren-edgar-phd-13",
+        "sourceDate": "2026-03-11",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：时间紧就先锁死必做项，狠狠干完再加码！",
+      "reviewedAt": "2026-12-07T22:07:24+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-08",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：别怕零件互相打架；你每解决一个接口，整套本领就更能打！",
       "reviewedAt": "2026-12-05T22:10:29+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-06",
-      "card": {
-        "person": "凯利·牟",
-        "idea": "害怕不是退场信号，而是需要新技术的提醒",
-        "story": "凯利·牟六年级移居美国后，因口音和当众说英语深感焦虑，甚至出现言语障碍。她仍走进表演课；焦虑加重时，她学习用呼吸和身体感找回自然声音，后来与同学创办了剧团。",
-        "lesson": "本项目原创：上台前慢呼气三轮，脚掌压地再开口",
-        "sourceTitle": "Being on stage terrified her. So she majored in theater.",
-        "sourceUrl": "https://news.berkeley.edu/2026/05/12/graduating-student-profile-kelly-mou/",
-        "sourceDate": "2026-05-12",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：紧张就稳住呼吸和脚下，声音照样狠狠干出去！",
-      "reviewedAt": "2026-12-04T22:16:54+08:00",
       "revision": 1
     }
   ]
