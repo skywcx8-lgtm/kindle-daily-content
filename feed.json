@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T22:12:31+08:00",
+  "updatedAt": "2026-12-09T22:07:04+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-11",
+      "card": {
+        "person": "艾扬娜·奥朱库",
+        "idea": "情节写成卡片，才看得见哪里能移动",
+        "story": "哈佛学生艾扬娜·奥朱库写电视试播集时，把每个情节点各写在一张索引卡上，排满白板。她向同学讲述故事，允许关键道具被替换；大家轮流补充，她再把新点子接回剧情。",
+        "lesson": "本项目原创：作文先写六张情节卡，再重排顺序",
+        "sourceTitle": "Writing like it’s a ‘game of telephone’",
+        "sourceUrl": "https://news.harvard.edu/gazette/story/2025/12/writing-like-its-a-game-of-telephone/",
+        "sourceDate": "2025-12-04",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：故事乱了别硬扛，卡片铺开，狠狠干出清晰主线！",
+      "reviewedAt": "2026-12-09T22:06:33+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-10",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：时间紧就先锁死必做项，狠狠干完再加码！",
       "reviewedAt": "2026-12-07T22:07:24+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-08",
-      "card": {
-        "person": "斯蒂芬妮·韩",
-        "idea": "一次失败只暴露一个缺口，不定义整个人",
-        "story": "MIT学生斯蒂芬妮·韩刚入学时线性代数不及格，一度十分受挫。她没有把失败当成定论，而是决定重修，弄清需要加力之处，并学会主动求助；后来还把这段经历讲给新生。",
-        "lesson": "本项目原创：错题只贴原因标签，不给自己贴标签",
-        "sourceTitle": "MIT student leaders: Q&A with peer advisor Stephanie Han",
-        "sourceUrl": "https://news.mit.edu/2026/mit-student-leaders-qa-peer-advisor-stephanie-han-1123",
-        "sourceDate": "2026-11-23",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：别让一道错题给你定型；标出原因，下一轮狠狠干回来！",
-      "reviewedAt": "2026-12-06T22:12:45+08:00",
       "revision": 1
     }
   ]
