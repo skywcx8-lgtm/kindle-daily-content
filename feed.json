@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T22:07:04+08:00",
+  "updatedAt": "2026-12-10T22:14:47+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-12",
+      "card": {
+        "person": "阿德里安·洛萨诺-杜兰",
+        "idea": "信息多不等于判断准，关键是找对变量",
+        "story": "航空学者阿德里安·洛萨诺-杜兰和袁媛研究火星飞船热流。他们没有把二十个变量全塞进模型，而是筛出两个信息最强的组合量；原本约需两千次实验的问题，九次实验便可建模。",
+        "lesson": "本项目原创：读题先圈三项关键量，再列式",
+        "sourceTitle": "A Unit-Free Shortcut to Better Science",
+        "sourceUrl": "https://www.caltech.edu/about/news/a-unit-free-shortcut-to-better-science",
+        "sourceDate": "2025-10-29",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：条件再多也别慌，圈住关键量，狠狠干到答案！",
+      "reviewedAt": "2026-12-10T22:14:16+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-11",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：别让线索从耳边溜走；抓住一词，狠狠干出下一问！",
       "reviewedAt": "2026-12-08T22:11:56+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-09",
-      "card": {
-        "person": "劳伦·埃德加",
-        "idea": "资源有限时，先排必做项，再准备取舍",
-        "story": "宇航员候选人劳伦·埃德加曾参与阿尔忒弥斯三号地质团队。她介绍，月球考察要先定地点和关键观察，用优先矩阵安排样本，并预先写清哪些任务可删、哪些有余时再做。",
-        "lesson": "本项目原创：开题前列必做、可删、拓展三栏",
-        "sourceTitle": "From Earth to Orbit: A Q&A with Astronaut Candidate Lauren Edgar (PhD '13)",
-        "sourceUrl": "https://www.caltech.edu/about/news/from-earth-to-orbit-a-qa-with-astronaut-candidate-lauren-edgar-phd-13",
-        "sourceDate": "2026-03-11",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：时间紧就先锁死必做项，狠狠干完再加码！",
-      "reviewedAt": "2026-12-07T22:07:24+08:00",
       "revision": 1
     }
   ]
