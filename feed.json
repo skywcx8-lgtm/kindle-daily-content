@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:14:47+08:00",
+  "updatedAt": "2026-12-11T22:08:50+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-13",
+      "card": {
+        "person": "约翰尼·琼斯六世",
+        "idea": "真正的取舍，要看价值冲突时你先护住什么",
+        "story": "MIT数学系学生约翰尼·琼斯带新生做价值反思：每人先写十个重要词，把它们逐个丢弃，直到只剩一个。过程并非寻找标准答案，而是看清多种价值冲突时，自己究竟如何取舍。",
+        "lesson": "本项目原创：做选择时写三条底线，再检查是否冲突",
+        "sourceTitle": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+        "sourceUrl": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+        "sourceDate": "2026-12-08",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：选择别跟风，守住你的底线，再狠狠干出行动！",
+      "reviewedAt": "2026-12-11T22:08:22+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-12",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：故事乱了别硬扛，卡片铺开，狠狠干出清晰主线！",
       "reviewedAt": "2026-12-09T22:06:33+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-10",
-      "card": {
-        "person": "奥德丽·泰",
-        "idea": "好追问来自记住前文，再把细节带回来",
-        "story": "斯坦福学生奥德丽·泰参加口述史实习。她没有照着固定问题一路问到底，而是按受访者调整提问；谈话中记住前面出现的细节，稍后再把它带回来追问，让对话不断深入。",
-        "lesson": "本项目原创：听讲记一词，结束后用它追问一次",
-        "sourceTitle": "From the Interview to the Archives: Oral History Interns 2026",
-        "sourceUrl": "https://historicalsociety.stanford.edu/news/interview-archives-oral-history-interns-2026",
-        "sourceDate": "2026",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：别让线索从耳边溜走；抓住一词，狠狠干出下一问！",
-      "reviewedAt": "2026-12-08T22:11:56+08:00",
       "revision": 1
     }
   ]
