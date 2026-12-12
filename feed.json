@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T22:08:50+08:00",
+  "updatedAt": "2026-12-12T22:12:21+08:00",
   "days": [
+    {
+      "schemaVersion": 1,
+      "contentDate": "2026-12-14",
+      "card": {
+        "person": "雷莎·莱亚尔",
+        "idea": "真正的借鉴，不是复制别人，而是长出自己的判断",
+        "story": "滑板选手雷莎·莱亚尔十三岁便获奥运银牌，五年后在达喀尔青奥会担任榜样。面对年轻选手，她提醒他们不要复制别人，要保持真实，把与众不同之处变成自己的力量。",
+        "lesson": "本项目原创：看范例前先写两句自己的答案",
+        "sourceTitle": "Beyond the medals: Kipchoge and Leal inspire the next generation at Dakar 2026",
+        "sourceUrl": "https://www.olympics.com/ioc/news/beyond-the-medals-kipchoge-and-leal-inspire-the-next-generation-at-dakar-2026",
+        "sourceDate": "2026-11-12",
+        "kind": "案例提炼"
+      },
+      "encouragement": "本项目原创：范例只借一招，你的版本狠狠干到底！",
+      "reviewedAt": "2026-12-12T22:11:51+08:00",
+      "revision": 1
+    },
     {
       "schemaVersion": 1,
       "contentDate": "2026-12-13",
@@ -34,23 +51,6 @@
       },
       "encouragement": "本项目原创：条件再多也别慌，圈住关键量，狠狠干到答案！",
       "reviewedAt": "2026-12-10T22:14:16+08:00",
-      "revision": 1
-    },
-    {
-      "schemaVersion": 1,
-      "contentDate": "2026-12-11",
-      "card": {
-        "person": "艾扬娜·奥朱库",
-        "idea": "情节写成卡片，才看得见哪里能移动",
-        "story": "哈佛学生艾扬娜·奥朱库写电视试播集时，把每个情节点各写在一张索引卡上，排满白板。她向同学讲述故事，允许关键道具被替换；大家轮流补充，她再把新点子接回剧情。",
-        "lesson": "本项目原创：作文先写六张情节卡，再重排顺序",
-        "sourceTitle": "Writing like it’s a ‘game of telephone’",
-        "sourceUrl": "https://news.harvard.edu/gazette/story/2025/12/writing-like-its-a-game-of-telephone/",
-        "sourceDate": "2025-12-04",
-        "kind": "案例提炼"
-      },
-      "encouragement": "本项目原创：故事乱了别硬扛，卡片铺开，狠狠干出清晰主线！",
-      "reviewedAt": "2026-12-09T22:06:33+08:00",
       "revision": 1
     }
   ]
